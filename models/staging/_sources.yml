@@ -6,10 +6,14 @@ sources:
     schema: raw
     tables:
       - name: suppliers
-        description: ผู้จำหน่ายสินค้า
+        description: ผู้จำหน่ายสินค้า (10 เเถว)
       - name: customer
         description: ลูกค้า (30 เเถว)
       - name: employees
         description: ข้อมูลพนักงาน (9 เเถว)
       - name: shippers
         description: ผู้จัดส่งสินค้า (3 แถว)
+      - name: products
+        description: สินค้า (45 แถว)
+      - name: orders
+        description: ใบสั่งซื้อ (48 แถว)
