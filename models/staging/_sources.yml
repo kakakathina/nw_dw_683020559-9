@@ -17,3 +17,15 @@ sources:
         description: สินค้า (45 แถว)
       - name: orders
         description: ใบสั่งซื้อ (48 แถว)
+      - name: order_details
+        description: รายละเอียดใบสั่งซื้อ (58 แถว)
+  - name: legacy
+    description: ข้อมูลระบบขายเดิม (ก.ค. 2003–พ.ค. 2005)
+    schema: raw
+    tables:
+      - name: orders
+        identifier: legacy_orders
+        description: ใบสั่งซื้อระบบเดิม (830 แถว)
+      - name: order_details
+        identifier: legacy_order_details
+        description: รายการสินค้าในใบสั่งซื้อระบบเดิม (2,155 แถว)
